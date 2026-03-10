@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anthony Gereda — Accounting & Finance</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">AG</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__menu" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__circle hero__circle--1"></div>
+      <div class="hero__circle hero__circle--2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="hero__inner">
+    <div class="hero__photo reveal">
+      <img src="anthony-gereda.jpg" alt="Anthony Gereda" />
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Accounting &amp; Finance Student</p>
+      <h1 class="hero__name reveal delay-1">Anthony<br/><em>Gereda</em></h1>
+      <p class="hero__tagline reveal delay-2">Dean's List scholar at Rutgers Business School, pursuing a B.S. in Accounting with a focus on corporate finance, analysis, and the CPA.</p>
+      <div class="hero__actions reveal delay-3">
+        <a href="#contact" class="btn btn--primary">Get in touch</a>
+        <a href="#experience" class="btn btn--ghost">View experience</a>
+      </div>
+    </div>
+    </div><!-- end hero__inner -->
+    <div class="hero__badge reveal delay-4">
+      <span class="badge__label">Currently at</span>
+      <span class="badge__school">Rutgers Business School</span>
+      <span class="badge__year">Class of 2027</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <div class="about__label section-label">About me</div>
+        <div class="about__body">
+          <h2 class="about__heading">Numbers tell a story.<br/><em>I make sure it's the right one.</em></h2>
+          <p class="about__text">I'm Anthony Gereda, an accounting and corporate finance student at Rutgers Business School in New Brunswick, NJ. After building a strong academic foundation at Bentley University (GPA 3.50, High Honor Roll), I transferred to Rutgers to deepen my expertise and work toward becoming a CPA.</p>
+          <p class="about__text">Beyond the classroom, I've developed real-world business acumen through customer-facing roles — learning how to read consumer behavior, drive sales, and maintain financial accuracy under pressure. I bring the same discipline to every balance sheet, financial statement, and analysis I produce.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">3.50</span>
+              <span class="stat__desc">GPA at Bentley University</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">30%</span>
+              <span class="stat__desc">Sales increase achieved at Champs</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">150%</span>
+              <span class="stat__desc">Rise in positive customer reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <p class="section-label">Work experience</p>
+      <h2 class="section-heading">Where I've made<br/><em>an impact</em></h2>
+
+      <div class="timeline">
+
+        <div class="timeline__item reveal-up">
+          <div class="timeline__meta">
+            <span class="timeline__period">Aug 2022 — Present</span>
+            <span class="timeline__tag">Current</span>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__role">Sales Associate</h3>
+                <p class="timeline__company">Champs Sports — Paramus, NJ</p>
+              </div>
+              <div class="timeline__icon">🏪</div>
+            </div>
+            <ul class="timeline__bullets">
+              <li>Drove a <strong>30% increase in sales</strong> by strategically repositioning products to align with consumer trends.</li>
+              <li>Cleared <strong>100+ legacy units</strong> through targeted deals, freeing floor space for new inventory.</li>
+              <li>Prepared and reconciled daily accounts following standard accounting policies.</li>
+              <li>Conducted periodic inventory audits to maintain financial accuracy and data integrity.</li>
+              <li>Managed high-volume customer communications, contributing to a <strong>150% rise in positive reviews</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal-up delay-1">
+          <div class="timeline__meta">
+            <span class="timeline__period">Aug 2021 — Aug 2022</span>
+          </div>
+          <div class="timeline__card">
+            <div class="timeline__card-header">
+              <div>
+                <h3 class="timeline__role">Crew Member</h3>
+                <p class="timeline__company">Wendy's Company — Elmwood Park, NJ</p>
+              </div>
+              <div class="timeline__icon">🍔</div>
+            </div>
+            <ul class="timeline__bullets">
+              <li>Delivered high-quality customer experience to <strong>100+ daily customers</strong> in a fast-paced environment.</li>
+              <li>Increased drive-through productivity by <strong>25%</strong> through efficient, focused service.</li>
+              <li>Enhanced overall team output by <strong>50%</strong> by coordinating crew positions with the manager on duty.</li>
+              <li>Demonstrated adaptability by rotating across 4+ stations as operational needs demanded.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education section" id="education">
+    <div class="container">
+      <p class="section-label">Education</p>
+      <h2 class="section-heading">Academic<br/><em>foundation</em></h2>
+      <div class="edu-grid">
+
+        <div class="edu-card reveal-up">
+          <div class="edu-card__accent"></div>
+          <div class="edu-card__body">
+            <p class="edu-card__year">2024 — 2027</p>
+            <h3 class="edu-card__school">Rutgers Business School</h3>
+            <p class="edu-card__location">New Brunswick, NJ</p>
+            <p class="edu-card__degree">B.S. Accounting — Corporate Finance &amp; Accounting</p>
+            <div class="edu-card__badge">Dean's List</div>
+          </div>
+        </div>
+
+        <div class="edu-card reveal-up delay-1">
+          <div class="edu-card__accent"></div>
+          <div class="edu-card__body">
+            <p class="edu-card__year">2022 — 2024</p>
+            <h3 class="edu-card__school">Bentley University</h3>
+            <p class="edu-card__location">Waltham, MA</p>
+            <p class="edu-card__degree">B.S. Corporate Finance &amp; Accounting (Candidate)</p>
+            <div class="edu-card__badge">High Honor Roll · Dean's List · GPA 3.50</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <p class="section-label">Skills &amp; capabilities</p>
+      <h2 class="section-heading">What I bring<br/><em>to the table</em></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-group reveal-up">
+          <div class="skill-group__icon">📊</div>
+          <h3 class="skill-group__title">Finance &amp; Accounting</h3>
+          <ul class="skill-group__list">
+            <li>GAAP Principles &amp; Accounting Policies</li>
+            <li>Balance Sheets &amp; Financial Statements</li>
+            <li>Financial Reporting &amp; Bookkeeping</li>
+            <li>Risk Identification &amp; Analysis</li>
+            <li>Corporate Finance</li>
+            <li>CPA Candidate (in progress)</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal-up delay-1">
+          <div class="skill-group__icon">💻</div>
+          <h3 class="skill-group__title">Technology</h3>
+          <ul class="skill-group__list">
+            <li>Microsoft Excel (Proficient)</li>
+            <li>Microsoft Office Suite</li>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>Office Administration</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal-up delay-2">
+          <div class="skill-group__icon">🤝</div>
+          <h3 class="skill-group__title">Professional</h3>
+          <ul class="skill-group__list">
+            <li>Business Law Fundamentals</li>
+            <li>Team Collaboration &amp; Leadership</li>
+            <li>Consumer Trend Analysis</li>
+            <li>Inventory Audit &amp; Controls</li>
+            <li>Fluent in Spanish</li>
+            <li>Adaptability &amp; Multi-tasking</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__left">
+          <p class="section-label">Get in touch</p>
+          <h2 class="contact__heading">Let's connect<br/><em>and talk.</em></h2>
+          <p class="contact__sub">Whether you're looking for a driven finance intern, have a project in mind, or just want to connect — my inbox is always open.</p>
+          <div class="contact__links">
+            <a href="/cdn-cgi/l/email-protection#9ffef1ebf7f0f1e6f8faedfafbfeafdff8f2fef6f3b1fcf0f2" class="contact__link">
+              <span class="contact__link-icon">✉</span>
+              <span><span class="__cf_email__" data-cfemail="5e3f302a36313027393b2c3b3a3f6e1e39333f3732703d3133">[email&#160;protected]</span></span>
+            </a>
+            <a href="tel:8626685605" class="contact__link">
+              <span class="contact__link-icon">📞</span>
+              <span>(862) 668-5605</span>
+            </a>
+            <a href="https://www.linkedin.com/in/anthony-gereda-82923028b" target="_blank" rel="noopener" class="contact__link">
+              <span class="contact__link-icon">🔗</span>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about the opportunity…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-success" id="formSuccess">✓ Message sent! I'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__name">Anthony Gereda</span>
+      
